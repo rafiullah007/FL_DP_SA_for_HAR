@@ -1,0 +1,5 @@
+Scenario,Network Topology,Differential Privacy (σ),Data Distribution,Final Accuracy
+Baseline (Centralized),Traditional ML,None (0.0),IID (All pooled),94.47%
+Standard FL,Federated (FedAvg),None (0.0),Non-IID (alpha=0.5),88.06%
+Our Secure FL (Low Noise),Federated (FedAvg),Low (0.01),Non-IID (alpha=0.5),84.83%
+Our Secure FL (High Privacy),Federated (FedAvg),High (0.1),Non-IID (alpha=0.5),77.43%
